@@ -4,10 +4,10 @@ Yes, you can. In this tutorial, we will walkthrough an example
 of using non-primative type, both for data and model. The takeaway
 is that as long as your data type is _immutable_, you can use it in 
 DimmWitted in the same way as those primitive types. The code
-used in this tutorial can be found [here](https://github.com/zhangce/dw/blob/master/examples/julia_composite.jl).
+used in this tutorial can be found [here](https://github.com/HazyResearch/dimmwitted/blob/master/examples/julia_composite.jl).
 
 **Pre-requisites...** To understand this tutorial, we assume that you have
-already familiar with the [Julia walkthorugh](/dw/julia/), and knows how to
+already familiar with the [Julia walkthorugh](julia), and knows how to
 write a logistic regression model where both data and model are of the
 type `Cdouble`.
 
@@ -25,7 +25,7 @@ end
 
 This piece of code creates a type called `DoublePair` that consists of
 two `Cdouble` pairs. After we define this type, we can generate the data
-in a similar way as [Julia walkthorugh](/dw/julia/). For example,
+in a similar way as [Julia walkthorugh](julia). For example,
 one application we can try is to train two logistic regression 
 with complementary label (Line 9 and Line 11) in a single pass
 over the data:
@@ -69,7 +69,7 @@ function loss(row::Array{DoublePair,1}, model::Array{DoublePair,1})
 end
 ```
 
-Compared with [Julia walkthorugh](/dw/julia/), 
+Compared with [Julia walkthorugh](julia), 
 this piece of code calculates two losses and return the
 sum of it. You can write the gradient function
 in a way similar to the loss function.
