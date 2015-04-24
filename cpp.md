@@ -3,7 +3,7 @@ This tutorial will walkthrough step-by-step
 of how to creating a DimmWitted application
 in C++. This tutorial assumes that you
 already went through the 
-[installation guideline](https://github.com/HazyResearch/dimmwitted).
+[installation guideline](https://github.com/HazyResearch/dimmwitted#readme).
 Apart from C++, you can also write your
 application Julia, and you can find the
 corresponding tutorial [here](julia).
