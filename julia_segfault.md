@@ -16,7 +16,7 @@ in DimmWitted, we provide
 
 
 **Pre-requisites...** To understand this tutorial, we assume that you have
-already familiar with the [Julia walkthorugh](/dw/julia/).
+already familiar with the [Julia walkthorugh](julia).
 
 ### Built-in Sanity Checker
 
