@@ -1,16 +1,16 @@
 
 ## Julia Support: Can my gradient function accesses some global variables, e.g., stepsize?
 
-In the example we just show in logistic regression [here](/dw/julia/), we note
+In the example we just show in logistic regression [here](julia), we note
 that the gradient function uses the same stepsize (i.e., 0.00001) in all
 iterations. In real applications, we might want to use different
 stepsizes for different iterations; and more generally, we might also want
 to use some global variables inside the gradient function.
 In this tutorial, we will show you how to do this. The code can be found
-[here](https://github.com/zhangce/dw/blob/master/examples/julia_lr_shareddata.jl).
+[here](https://github.com/HazyResearch/dimmwitted/blob/master/examples/julia_lr_shareddata.jl).
 
 **Pre-requisites...** To understand this tutorial, we assume that you have
-already familiar with the [Julia walkthorugh](/dw/julia/), and knows how to
+already familiar with the [Julia walkthorugh](julia), and knows how to
 write a logistic regression model where the loss function and gradient function
 does not have access to global variables.
 
