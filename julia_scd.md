@@ -5,10 +5,10 @@ and column-to-row, that DimmWitted supported. In this tutorial,
 we will show how to write a logistic regression model using SCD instead of SGD.
 SCD for logistic regression is a column-to-row access method.
 The code can be found
-[here](https://github.com/zhangce/dw/blob/master/examples/julia_lr_scd.jl).
+[here](https://github.com/HazyResearch/dimmwitted/blob/master/examples/julia_lr_scd.jl).
 
 **Pre-requisites...** To understand this tutorial, we assume that you have
-already familiar with the [Julia walkthorugh](/dw/julia/), and knows how to
+already familiar with the [Julia walkthorugh](julia), and knows how to
 write a logistic regression model with SGD.
 
 ### Revising Gradient Function
