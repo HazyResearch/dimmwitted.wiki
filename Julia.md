@@ -12,27 +12,27 @@ that you might also be interested in.
 
   1. [How to write other access methods in Julia for DimmWitted?](julia_scd) We will
   show you an example of writing SCD with a column-to-row access method.
-  2. [I am getting a Segmentation Fault! What should I do?](/julia_segfault/) We will show you
+  2. [I am getting a Segmentation Fault! What should I do?](julia_segfault) We will show you
   the set of assumptions that we made on your Julia functions, how to use
   a simple tool provided by DimmWitted to sanity check these assumptions, and how
   to use the debugging mode in DimmWitted to diagnose the problem.
-  3. [Can I use non-primative data type, e.g., structure, in my data?](/julia_immutable/) Sure, you
+  3. [Can I use non-primative data type, e.g., structure, in my data?](julia_immutable) Sure, you
   can, but make sure they are immutable.
-  4. [Can my gradient function accesses some global variables, e.g., stepsize?](/julia_global/) Yes, but you need to see this tutorial.
-  5. [Can I use sparse input matrix?](/julia_sparse/) Yes, you can.
-  6. [Miscellaneous](/julia_misc/). We will document some tips we found in our experience 
+  4. [Can my gradient function accesses some global variables, e.g., stepsize?](julia_global) Yes, but you need to see this tutorial.
+  5. [Can I use sparse input matrix?](julia_sparse) Yes, you can.
+  6. [Miscellaneous](julia_misc). We will document some tips we found in our experience 
   that we hope you also found useful.
-  7. [Cheat Sheet](/julia_cheetsheet/). 
+  7. [Cheat Sheet](julia_cheetsheet). 
 
 **Pre-requisites...** To understand this tutorial, we assume that you already went through the
-[installation guideline](/installation/) and have all test passed.
+[installation guideline](installation) and have all test passed.
 
 ##Compile the DimmWitted Interface for Julia
 
-Recall from our [installation guideline](/installation/) that you already checked out
+Recall from our [installation guideline](installation) that you already checked out
 the code of DimmWitted by
 
-    git clone https://github.com/zhangce/dw
+    git clone https://github.com/HazyResearch/dimmwitted
 
 and lets still assume DW_HOME to be the name of the folder that contains the code (where
 the file `Makefile` sits). Compiling the DimmWitted Interface for Julia
@@ -86,7 +86,7 @@ You should see
 ##Writing a simple Julia application
 
 Let's start writing a logistic regression application in Julia.
-The code can be found [here](https://github.com/zhangce/dw/blob/master/examples/julia_lr.jl)
+The code can be found [here](https://github.com/HazyResearch/dimmwitted/blob/master/examples/julia_lr.jl)
 but we will walkthrough it together.
 
 The first thing you need to do is to create a Julia program,
