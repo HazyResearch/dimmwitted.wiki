@@ -30,9 +30,9 @@
   - DimmWitted.register_c2r(DimmWitted object, function)
   - DimmWitted.register_model_avg(Function handle, function)
 
-See [this page](/dw/julia/) and [this page](/dw/julia_scd/) for schema of `function`.
+See [this page](julia) and [this page](julia_scd) for schema of `function`.
 
-See [this page](/dw/julia_global/) for the meaning of the following three functions.
+See [this page](julia_global) for the meaning of the following three functions.
 
   - DimmWitted.register_row2
   - DimmWitted.register_col2
