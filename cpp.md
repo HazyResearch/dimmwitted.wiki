@@ -1,6 +1,3 @@
-<html>
-![equation](http://www.sciweavers.org/tex2img.php?eq=1%2Bsin%28mc%5E2%29%0D%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
-</html>
 
 This tutorial will walkthrough step-by-step
 of how to creating a DimmWitted application
@@ -26,30 +23,25 @@ to make sure we are on the same page.
 In this example, we will encode a logistic regression
 over Boolean random variables, that can take
 values from 0 and 1. We will have a set of
-random variables $$\{y_1,...,y_n\}$$. For
-each random variable $$\{y_i\}$$, we have a set of 
-features denoted as $$\mathcal{X_i}=\{x_{i1},...,x_{im}\}$$.
-We also have a set of real-value weights $$\Omega=\{w_i,...,w_m\}$$.
+random variables {y_1,...,y_n}. For
+each random variable y_i, we have a set of 
+features denoted as X_i={x_i1...x_im}.
+We also have a set of real-value weights O={w_1,...,w_m}.
 Given these settings, we can define the
-probability distribution of each $$y_i$$ 
-equal to a certain value (0 or 1) as
+probability distribution of each u_i 
+equal to a certain value (0 or 1).
 
-$$\Pr\left[ y_i = y ; \mathcal{X_i}, \Omega \right] = \frac{\exp\left\{y\sum_j w_{j}x_{wj}\right\}}{1 + \exp\left\{\sum_j w_{j}x_{wj}\right\}}$$
-
-Assume that we already observe the value that each $$y_i$$
-should take, denoted as $$\hat{y_i}$$, training a logistic
+Assume that we already observe the value that each y_i
+should take, denoted as y_i*, training a logistic
 regression model is to find the set of weight
-that minimizes the negative log likelihood, which is defined as
-
-$$\mathcal{L}\left(\Omega\right) = \sum_i - \log \Pr\left[ y_i = \hat{y_i} ; \mathcal{X_i}, \Omega \right]$$
-
+that minimizes the negative log likelihood.
 To solve this mathematical optimization problem, we
 will implement an approach called _Stochastic Gradient
 Descent (SGD)_. It contains multiple steps as follows
 
-  1. Pick an $$i$$;
-  2. Calculate the gradient $$\nabla^{(i)}_j = \frac{\partial}{\partial w_j} \left(- \log \Pr\left[y_i=\hat{y_i};\mathcal{X_i}, \Omega\right] \right)$$;
-  3. Update $$w_j$$ to be $$w_j + \lambda \nabla^{(i)}_j$$, where $$\lambda$$ is a constant step size.
+  1. Pick an i;
+  2. Calculate the gradient.
+  3. Update the weight with the gradient with a constant step size.
   4. Repeat 1.
 
 We will then show how to write this simple SGD algorithm inside DimmWitted.
@@ -68,7 +60,7 @@ by
 
 In DimmWitted, the workspace contains a set of objects
 that will be changed during execution, in our case, this
-workspace contains $$\Omega$$, which is a set of weights
+workspace contains O, which is a set of weights
 that we are going to update. In DimmWitted, we
 need to define a class for the workspace
 
@@ -94,7 +86,7 @@ We can see that this class contains four components:
 
   1. Line 3-4: These two lines define a double-typed pointer,
   and the number of elements in this pointer. One can think
-  about each double number here corresponds to one $$w_j \in \Omega$$.
+  about each double number here corresponds to one weight w_j.
   2. Line 6-7: These two lines define a constructor for the 
   workspace. In this simple example, we take as input the
   number of elements, and allocate the memory space.
