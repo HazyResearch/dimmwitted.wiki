@@ -10,7 +10,7 @@ compile the DimmWitted support for Julia using stochastic gradient descent
 in DimmWitted that is not covered by this tutorial, following is a list of pages 
 that you might also be interested in.
 
-  1. [How to write other access methods in Julia for DimmWitted?](/julia_scd/) We will
+  1. [How to write other access methods in Julia for DimmWitted?](julia_scd) We will
   show you an example of writing SCD with a column-to-row access method.
   2. [I am getting a Segmentation Fault! What should I do?](/julia_segfault/) We will show you
   the set of assumptions that we made on your Julia functions, how to use
