@@ -5,16 +5,16 @@ set, and therefore DimmWitted provides the support of using the native Julia
 type `SparseMatrixCSC{T1,Int64}` directly. In this tutorial, we
 walk through how to use this feature.
 The code can be found
-[here](https://github.com/zhangce/dw/blob/master/examples/julia_sparse.jl).
+[here](https://github.com/HazyResearch/dimmwitted/blob/master/examples/julia_sparse.jl).
 
 **Pre-requisites...** To understand this tutorial, we assume that you have
-already familiar with the [Julia walkthorugh](/dw/julia/), and knows how to
+already familiar with the [Julia walkthorugh](julia), and knows how to
 write a logistic regression model with dense data.
 
 ### Prepare the Data Set
 
 We still use the same synthetic data set that we created for
-the [dense case](/dw/julia/) by using
+the [dense case](julia) by using
 
 ```julia
 sparse_example=sparse(examples)
