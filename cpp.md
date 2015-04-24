@@ -3,15 +3,15 @@ This tutorial will walkthrough step-by-step
 of how to creating a DimmWitted application
 in C++. This tutorial assumes that you
 already went through the 
-[installation guideline](/installation/).
+[installation guideline](https://github.com/HazyResearch/dimmwitted).
 Apart from C++, you can also write your
 application Julia, and you can find the
-corresponding tutorial [here](/walkthrough#/).
+corresponding tutorial [here](julia).
 
 The application that we are going to
 build is to train a logistic regression 
 model on dense data set. You can find
-the code [here](https://github.com/zhangce/dw/blob/master/src/app/glm_dense_sgd.h), but we are going to
+the code [here](https://github.com/HazyResearch/dimmwitted/blob/master/src/app/glm_dense_sgd.h), but we are going to
 walk through it step-by-step.
 
 ##A Primer for Logistic Regression
