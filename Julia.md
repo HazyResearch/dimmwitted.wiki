@@ -29,7 +29,7 @@ that you might also be interested in.
 
 ##Compile the DimmWitted Interface for Julia
 
-Recall from our [installation guideline](installation) that you already checked out
+Recall from our [installation guideline](https://github.com/HazyResearch/dimmwitted) that you already checked out
 the code of DimmWitted by
 
     git clone https://github.com/HazyResearch/dimmwitted
