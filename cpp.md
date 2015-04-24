@@ -1,3 +1,4 @@
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
 
 This tutorial will walkthrough step-by-step
 of how to creating a DimmWitted application
