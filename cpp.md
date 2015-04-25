@@ -26,7 +26,7 @@ values from 0 and 1. We will have a set of
 random variables {y_1,...,y_n}. For
 each random variable y_i, we have a set of 
 features denoted as X_i={x_i1...x_im}.
-We also have a set of real-value weights O={w_1,...,w_m}.
+We also have a set of real-value weights {w_1,...,w_m}.
 Given these settings, we can define the
 probability distribution of each u_i 
 equal to a certain value (0 or 1).
@@ -60,7 +60,7 @@ by
 
 In DimmWitted, the workspace contains a set of objects
 that will be changed during execution, in our case, this
-workspace contains O, which is a set of weights
+workspace contains all weights (pointed by `p`)
 that we are going to update. In DimmWitted, we
 need to define a class for the workspace
 
