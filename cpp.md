@@ -97,7 +97,12 @@ We can see that this class contains four components:
 
 ####Define the Gradient Function
 
-We then define the gradient function. 
+We then define the gradient function that we will
+use later with `register_row` to let DimmWitted know
+that this is the function to execute. This function 
+takes as the input of a a vector (i.e., one x_i)
+and the point to a model (i.e., w_1,...,w_n) and
+update the model.
 
 ```c++
 double f_lr_grad(const DenseVector<double>* const ex,
