@@ -28,7 +28,7 @@ each random variable y_i, we have a set of
 features denoted as X_i={x_i1...x_im}.
 We also have a set of real-value weights {w_1,...,w_m}.
 Given these settings, we can define the
-probability distribution of each u_i 
+probability distribution of each y_i 
 equal to a certain value (0 or 1).
 
 Assume that we already observe the value that each y_i
